@@ -19,3 +19,7 @@ See [PROGRESS.md](PROGRESS.md). Only verified submissions will be marked Accepte
 ## Solution format
 
 Each solution should include the problem number, original problem link, Python implementation, complexity analysis, and tests.
+
+## First contribution
+
+Read the [contribution guide](CONTRIBUTING.md) and start with [this documentation issue](https://github.com/Chetan-Biranje/LeetCode-Solutions/issues/1). See [LICENSE](LICENSE) for Apache 2.0 and [NOTICE](NOTICE) for attribution.
