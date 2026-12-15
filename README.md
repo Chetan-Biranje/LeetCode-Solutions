@@ -20,6 +20,14 @@ See [PROGRESS.md](PROGRESS.md). Only verified submissions will be marked Accepte
 
 Each solution should include the problem number, original problem link, Python implementation, complexity analysis, and tests.
 
+### Before submitting
+
+Check each [solution write-up](#solution-format) against these points.
+
+- [ ] Cover the smallest valid input and any permitted duplicates, empty inputs or boundary values.
+- [ ] Define the input size and justify worst-case time and auxiliary space, including recursion depth.
+- [ ] Run the Python 3 tests locally. Record the command, expected values and observed results for a typical case and an edge case. Track platform acceptance separately in [Progress](#progress).
+
 ## First contribution
 
 Read the [contribution guide](CONTRIBUTING.md) and start with [this documentation issue](https://github.com/Chetan-Biranje/LeetCode-Solutions/issues/1). See [LICENSE](LICENSE) for Apache 2.0 and [NOTICE](NOTICE) for attribution.
